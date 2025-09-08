@@ -26,13 +26,13 @@ header h1 {
 nav a {
   margin: 0 15px;
   text-decoration: none;
-  color: #6b46c1;
+  color: #0a0a0a;
   font-weight: bold;
   transition: color 0.3s ease;
 }
 
 nav a:hover {
-  color: #4c2a91;
+  color: #090909;
 }
 
 /* Cards (sections) */
@@ -48,7 +48,7 @@ nav a:hover {
 /* Headings */
 h2 {
   margin-top: 0;
-  color: #6b46c1;
+  color: #030303;
   font-size: 1.4rem;
   border-bottom: 2px solid #eee;
   padding-bottom: 0.4rem;
@@ -63,7 +63,7 @@ li {
 }
 
 a {
-  color: #6b46c1;
+  color: #060606;
   text-decoration: none;
 }
 
